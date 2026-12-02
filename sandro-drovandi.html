@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sandro Drovandi · ODEX</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#09090b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --orange: #FF7F00; --blue: #04A1FF; --bg: #09090b; --surface: #111113; --surface-2: #1a1a1e;
+    --line: #2a2a30; --text: #e4e4e7; --muted: #9a9aa5;
+    --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--text); font: 400 16px/1.5 var(--font);
+    -webkit-font-smoothing: antialiased; padding-inline: 16px; padding-block: 24px;
+    min-height: 100vh; display: grid; place-items: start center; }
+  .card { width: 100%; max-width: 420px; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 24px; overflow: hidden; }
+  .top { position: relative; padding: 28px 24px; border-bottom: 1px solid var(--line);
+    background: radial-gradient(120% 90% at 0% 0%, rgba(4,161,255,.22), transparent 60%),
+                radial-gradient(90% 80% at 100% 100%, rgba(255,127,0,.20), transparent 62%), var(--bg);
+    display: flex; flex-direction: column; gap: 56px; }
+  .logo { display: block; height: 28px; width: auto; max-width: 160px; margin-left: -29px; }
+  .wordmark { font-weight: 800; font-size: 24px; letter-spacing: .18em; color: #fff; }
+  .id { display: flex; flex-direction: column; gap: 8px; }
+  h1 { margin: 0; font: 700 34px/1.08 var(--font); letter-spacing: -.02em; color: #fff; text-wrap: balance; }
+  .role { margin: 0; font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+  .body { padding: 24px; display: flex; flex-direction: column; gap: 24px; }
+  .actions { display: grid; gap: 10px; }
+  .btn { position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center;
+    justify-content: center; gap: 10px; min-height: 54px; padding: 0 20px; border-radius: 14px;
+    font: 700 16px/1 var(--font); text-decoration: none; transition: transform .12s ease; }
+  .btn:active { transform: scale(.97); }
+  .btn:focus-visible, .row:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .btn.primary { background: var(--orange); color: #fff; }
+  .btn.primary::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(255,255,255,.16);
+    transform: translateX(-101%); transition: transform .4s cubic-bezier(.16,1,.3,1); }
+  .btn.primary:hover::after, .btn.primary:focus-visible::after { transform: translateX(0); }
+  .btn.primary .arrow { transition: transform .25s ease; }
+  .btn.primary:hover .arrow { transform: translateX(4px); }
+  .btn.ghost { border: 1px solid var(--line); color: var(--text); background: transparent; font-weight: 600; }
+  .btn.ghost:hover { background: var(--surface-2); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .rows { display: flex; flex-direction: column; }
+  .row { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 14px 0;
+    border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+  .row:first-child { border-top: 0; padding-top: 0; }
+  .ico { width: 40px; height: 40px; border-radius: 12px; flex: none; background: var(--surface-2);
+    border: 1px solid var(--line); display: grid; place-items: center; color: var(--blue); }
+  .ico svg { width: 18px; height: 18px; }
+  .txt { display: flex; flex-direction: column; min-width: 0; }
+  .lbl { font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .val { font-weight: 500; overflow-wrap: anywhere; }
+  a.row:hover .val { color: #fff; }
+  .foot { padding: 16px 24px; border-top: 1px solid var(--line); font-size: 11px; font-weight: 600;
+    letter-spacing: .24em; text-transform: uppercase; color: #6b6b75; text-align: center; }
+</style>
+</head>
+<body>
+<main class="card">
+  <header class="top">
+    <img class="logo" src="https://www.odex.it/wp-content/themes/odex/assets/img/logo/odex-logo-light.svg" alt="ODEX" height="28"
+         onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'wordmark',textContent:'ODEX'}))">
+    <div class="id">
+      <h1>Sandro Drovandi</h1>
+      <p class="role">Event Manager</p>
+    </div>
+  </header>
+  <div class="body">
+    <div class="actions">
+      <a class="btn primary" href="sandro-drovandi.vcf" download="sandro-drovandi.vcf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+        Salva contatto
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn ghost" href="tel:+393337123643">Chiama</a>
+    </div>
+    <div class="rows">
+      <a class="row" href="mailto:eventi@odex.it">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+        <span class="txt"><span class="lbl">Email</span><span class="val">eventi@odex.it</span></span>
+      </a>
+      <a class="row" href="tel:+393337123643">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <span class="txt"><span class="lbl">Telefono</span><span class="val">+39 333 712 3643</span></span>
+      </a>
+      <a class="row" href="https://www.odex.it">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+        <span class="txt"><span class="lbl">Sito</span><span class="val">www.odex.it</span></span>
+      </a>
+      <div class="row">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+        <span class="txt"><span class="lbl">Sede</span><span class="val">Via Cassala 30, 20143 Milano</span></span>
+      </div>
+    </div>
+  </div>
+  <footer class="foot">Unique experiences</footer>
+</main>
+</body>
+</html>
